@@ -1,0 +1,20 @@
+{
+  "name": "erpbrasil_transmissao",
+  "package": "erpbrasil-transmissao",
+  "version": "1.0.0",
+  "title": "مكتبة erpbrasil_transmissao للغة APL",
+  "description": "مكتبة erpbrasil_transmissao للغة APL. كلمات عربية للغة APL تلف حزمة erpbrasil.",
+  "entry": "erpbrasil_transmissao_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "erpbrasil-transmissao"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "erpbrasil_transmissao"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-erpbrasil_transmissao"
+}
