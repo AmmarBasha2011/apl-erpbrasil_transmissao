@@ -1,9 +1,9 @@
 {
-  "name": "erpbrasil_transmissao",
+  "name": "erpbrasil",
   "package": "erpbrasil-transmissao",
   "version": "1.0.0",
-  "title": "مكتبة erpbrasil_transmissao للغة APL",
-  "description": "مكتبة erpbrasil_transmissao للغة APL. كلمات عربية للغة APL تلف حزمة erpbrasil.",
+  "title": "مكتبة erpbrasil للغة APL",
+  "description": "مكتبة erpbrasil للغة APL. كلمات عربية للغة APL تلف حزمة erpbrasil.",
   "entry": "erpbrasil_transmissao_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
