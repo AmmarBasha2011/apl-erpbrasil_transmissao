@@ -1,11 +1,11 @@
-# مكتبة erpbrasil_transmissao للغة APL
+# مكتبة erpbrasil للغة APL
 
-مكتبة erpbrasil_transmissao للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `erpbrasil`.
+مكتبة erpbrasil للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `erpbrasil`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل erpbrasil_transmissao
+عمار مكتبة تحميل erpbrasil
 ```
 
 أو من داخل مشروعك:
